@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/schema/library.json",
+  "name": "BriSignal",
+  "version": "0.1.0",
+  "description": "LEGO Wireless Protocol 3 for the ESP32: find, connect to and control LEGO Powered Up hubs, attached devices and the remote control.",
+  "keywords": ["lego", "powered up", "lwp3", "ble", "bluetooth", "train", "motor", "remote control", "esp32"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/britronic-builds/brisignal.git"
+  },
+  "authors": [{ "name": "BriTronic", "url": "https://github.com/britronic-builds" }],
+  "license": "GPL-3.0-only",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "headers": "BriSignal.h",
+  "dependencies": [
+    { "owner": "h2zero", "name": "NimBLE-Arduino", "version": "^2.6.1", "platforms": "espressif32" }
+  ],
+  "export": {
+    "include": ["src", "examples", "library.json", "library.properties", "keywords.txt", "LICENSE", "NOTICE", "README.md", "CHANGELOG.md"]
+  }
+}
