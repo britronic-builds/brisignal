@@ -1,7 +1,6 @@
 name: CI
 
-# Only started by hand while the repository is private. Add push and pull_request when it
-# is published.
+# Only started by hand for now. Add push and pull_request for automatic runs.
 on:
   workflow_dispatch:
 
