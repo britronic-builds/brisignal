@@ -3,17 +3,12 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
 project uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.1.0] - 2026-12-30
 
-### Changed
-
-- The library is now called BriSignal and is included with `#include <BriSignal.h>` instead of
-  `<LWP3.h>`. The namespace `lwp3` and the macro `LWP3_MAX_HUBS` keep their names, which refer
-  to the protocol.
-- The library is now licensed under the GPL-3.0 instead of the MIT License, with an additional
-  permission for the binary libraries of Espressif, see `NOTICE`.
-
-## [0.1.0] - 2026-12-28
+First release. Before it, development builds of the library were called `lwp3-arduino`, were
+included with `#include <LWP3.h>` and were under the MIT License. It is now `#include <BriSignal.h>`
+and GPL-3.0, with an additional permission for the binary libraries of Espressif, see `NOTICE`. The
+namespace `lwp3` and the macro `LWP3_MAX_HUBS` keep their names, which refer to the protocol.
 
 ### Added
 
